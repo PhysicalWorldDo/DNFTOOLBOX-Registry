@@ -9,7 +9,7 @@
   "needAdmin": false,
   "projectUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Studio",
   "latest": {
-    "stable": "2.3.0"
+    "stable": "2.3.1"
   },
   "versions": [
     {
@@ -517,6 +517,19 @@
         "单件列表和图库支持直接输入时装代码搜索，例如 `14700`，有正式名称的时装也能按代码查找。",
         "缺少正式名称的单件按「职业·部位·代码」显示，修复 `chn_name_` 等占位名。",
         "图库支持自定义每页张数，切页复用已加载的预览，并恢复图库与预览区之间的拖动分隔线。"
+      ],
+      "minToolboxVersion": "0.1.0"
+    },
+    {
+      "version": "2.3.1",
+      "channel": "stable",
+      "releaseDate": "2026-11-24",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Studio/releases/download/v2.3.1/dnf_avatar_studio-2.3.1-win-x64.zip",
+      "sha256": "985238B4AFA947A4B6AF9D0F5EF96A7446D7C1F7A4EF9DA34A074E0857E69CCF",
+      "size": 7062696,
+      "changelog": [
+        "染色面板新增 0–100% 透明度调节，支持全部、所选部位和单个 IMG，调整可预览并随补丁导出。",
+        "导入 IMG 后可从染色工作台直接导出 NPK 补丁。"
       ],
       "minToolboxVersion": "0.1.0"
     }
