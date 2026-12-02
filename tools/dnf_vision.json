@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "dnf_vision",
+  "name": "DNFVision",
+  "category": "图像工具",
+  "description": "以图片或截图检索 DNF 素材，定位 NPK、IMG 与帧号。",
+  "icon": "",
+  "entry": "DNFVision.exe",
+  "needAdmin": false,
+  "projectUrl": "https://github.com/PhysicalWorldDo/DNFVision",
+  "latest": {
+    "stable": "0.1.0"
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "channel": "stable",
+      "releaseDate": "2026-12-02",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNFVision/releases/download/v0.1.0/DNFVision-0.1.0-win-x64.zip",
+      "sha256": "2efe61fffd2f54a363e1894e35676c8d7b0afa1f58187c4bfbb2bea506057034",
+      "size": 305304815,
+      "changelog": [
+        "首个 Windows x64 便携版，支持图片、截图与剪贴板图片检索，定位原始 NPK、IMG 与帧号。",
+        "附带 167,164 个可检索 IMG 的预建图像索引、SigLIP 2 图像模型与 DirectML 运行库；不包含原始游戏资源。",
+        "支持独立素材目录建库、默认规则分别取消、自选 NPK 排除、停止及续建；原始 NPK/IMG 始终只读。"
+      ],
+      "minToolboxVersion": "0.4.1"
+    }
+  ],
+  "permissions": [],
+  "tags": ["DNF", "NPK", "IMG", "识图", "素材检索"],
+  "status": "active",
+  "blockedVersions": []
+}

@@ -154,6 +154,12 @@
       "name": "Neople Frame 视频播放器",
       "category": "资源工具",
       "manifestUrl": "tools/neople_video_player.json"
+    },
+    {
+      "id": "dnf_vision",
+      "name": "DNFVision",
+      "category": "图像工具",
+      "manifestUrl": "tools/dnf_vision.json"
     }
   ]
 }
