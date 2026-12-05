@@ -160,6 +160,12 @@
       "name": "DNFVision",
       "category": "图像工具",
       "manifestUrl": "tools/dnf_vision.json"
+    },
+    {
+      "id": "dnf_effect_studio",
+      "name": "DNF特效工作台",
+      "category": "资源工具",
+      "manifestUrl": "tools/dnf_effect_studio.json"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "dnf_effect_studio",
+  "name": "DNF特效工作台",
+  "category": "资源工具",
+  "description": "基于客户端资源建立光环与称号索引，支持 ANI 预览和一键替换。",
+  "icon": "",
+  "entry": "bin/run.cmd",
+  "needAdmin": false,
+  "projectUrl": "https://github.com/PhysicalWorldDo/DNFEffectStudio",
+  "latest": {
+    "stable": "1.0.3"
+  },
+  "versions": [
+    {
+      "version": "1.0.3",
+      "channel": "stable",
+      "releaseDate": "2026-12-05",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNFEffectStudio/releases/download/v1.0.3/dnf_effect_studio-1.0.3-win-x64.zip",
+      "sha256": "1dd54723d783d3890252f7062a06af0a88cc95c2de50f7a727201c076c035d2b",
+      "size": 16126863,
+      "changelog": [
+        "整合光环库、称号库、ANI 预览和一键替换，统一从客户端路径识别资源。",
+        "光环库和称号库支持统一生成与更新。",
+        "图集改为逐页二进制传输，修复大型光环预览崩溃并保留原始画质。",
+        "移除激活功能，使用内置标题栏，未知光环排列在列表末尾。"
+      ],
+      "minToolboxVersion": "0.1.0"
+    }
+  ],
+  "permissions": [],
+  "tags": [
+    "DNF",
+    "光环",
+    "称号",
+    "ANI",
+    "资源替换"
+  ],
+  "status": "active",
+  "blockedVersions": [],
+  "iconSource": "bin/app/DNF特效工作台.exe"
+}
