@@ -9,7 +9,7 @@
   "needAdmin": false,
   "projectUrl": "https://github.com/PhysicalWorldDo/DNFVision",
   "latest": {
-    "stable": "0.1.0"
+    "stable": "1.0.0"
   },
   "versions": [
     {
@@ -23,6 +23,23 @@
         "首个 Windows x64 便携版，支持图片、截图与剪贴板图片检索，定位原始 NPK、IMG 与帧号。",
         "附带 167,164 个可检索 IMG 的预建图像索引、SigLIP 2 图像模型与 DirectML 运行库；不包含原始游戏资源。",
         "支持独立素材目录建库、默认规则分别取消、自选 NPK 排除、停止及续建；原始 NPK/IMG 始终只读。"
+      ],
+      "minToolboxVersion": "0.4.1"
+    },
+    {
+      "version": "1.0.0",
+      "channel": "stable",
+      "releaseDate": "2026-12-06",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNFVision/releases/download/v1.0.0/DNFVision-win-x64.zip",
+      "sha256": "b18292165c7ae4b14624cc944a27b58627ad20fd1c79331de553a23e62a43794",
+      "size": 313344588,
+      "changelog": [
+        "附带 166,420 个可检索 IMG 的预建索引、图像模型和推理运行库，绑定素材目录即可使用。",
+        "首次来源为空，支持绑定、移除和重新绑定目录，保留已有识别索引。",
+        "缺失或版本不同的 NPK 仅提示，按 IMG 校验并复用兼容索引，仅跳过不可用部分。",
+        "支持 IMG 增量建库，复用未变素材，只处理新增、变化和删除项，同模型继续使用检索码本。",
+        "新增默认开启的“仅训练官方 NPK”规则，匹配 sprite.NPK 和 sprite_*.NPK，设置随素材库保存。",
+        "直接双击 DNFVision.exe 启动，无需 CMD 启动脚本；升级保留 data 中的索引和素材绑定。"
       ],
       "minToolboxVersion": "0.4.1"
     }
