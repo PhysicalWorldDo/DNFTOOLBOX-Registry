@@ -9,7 +9,7 @@
   "needAdmin": false,
   "projectUrl": "https://github.com/PhysicalWorldDo/DNFVision",
   "latest": {
-    "stable": "1.0.0"
+    "stable": "1.0.1"
   },
   "versions": [
     {
@@ -40,6 +40,21 @@
         "支持 IMG 增量建库，复用未变素材，只处理新增、变化和删除项，同模型继续使用检索码本。",
         "新增默认开启的“仅训练官方 NPK”规则，匹配 sprite.NPK 和 sprite_*.NPK，设置随素材库保存。",
         "直接双击 DNFVision.exe 启动，无需 CMD 启动脚本；升级保留 data 中的索引和素材绑定。"
+      ],
+      "minToolboxVersion": "0.4.1"
+    },
+    {
+      "version": "1.0.1",
+      "channel": "stable",
+      "releaseDate": "2026-12-07",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNFVision/releases/download/v1.0.1/DNFVision-win-x64.zip",
+      "sha256": "5dbc115b381d7171a9e70acde15ecbcc30afa7ff7e9ceb9ede4d519279e3fd1c",
+      "size": 313925336,
+      "changelog": [
+        "NPK 版本改为文件大小与完整 SHA-256 内容校验，修改时间不再参与判断；同大小、同时间但内容变化仍可检出。",
+        "随包索引补齐 16,448 个 NPK 的完整内容摘要，并完成 166,420 个可检索 IMG 的内容核验。",
+        "旧索引缺少全包摘要时单独提示，继续按 IMG 内容复用兼容索引；重新清点后补齐摘要并增量更新。",
+        "升级保留 data 中的用户索引、素材绑定与其他用户数据；原始 NPK/IMG 始终只读。"
       ],
       "minToolboxVersion": "0.4.1"
     }
