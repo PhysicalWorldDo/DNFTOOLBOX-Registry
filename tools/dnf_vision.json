@@ -9,7 +9,7 @@
   "needAdmin": false,
   "projectUrl": "https://github.com/PhysicalWorldDo/DNFVision",
   "latest": {
-    "stable": "1.0.2"
+    "stable": "1.0.3"
   },
   "versions": [
     {
@@ -70,6 +70,23 @@
         "旧的大小加时间与新的大小加摘要记录直接使用已有大小字段，无需索引迁移、重新清点或重新训练。",
         "缺失 NPK 与大小不匹配的包分别提示；同大小内容差异不在绑定阶段判断，实际 IMG 检索仍保留内容核验。",
         "升级保留 data 中的用户索引、识别特征、模型码本及素材绑定；原始 NPK/IMG 始终只读。"
+      ],
+      "minToolboxVersion": "0.4.1"
+    },
+    {
+      "version": "1.0.3",
+      "channel": "stable",
+      "releaseDate": "2026-12-09",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNFVision/releases/download/v1.0.3/DNFVision-win-x64.zip",
+      "sha256": "211f9896c1b605d497811693ba59e21bb3e352aee4533ba0102b7d45caea35df",
+      "size": 313394350,
+      "changelog": [
+        "右侧素材详情升级为 IMG 浏览器，点击结果直接打开对应 IMG 并定位命中帧。",
+        "支持前后翻帧、帧号跳转、按需加载缩略图，以及回到命中帧。",
+        "新增应用内大图浏览、适应窗口及 1:1 原始像素预览，连续翻帧保持缩放与画布位置。",
+        "浏览当前帧与检索命中帧独立，复制使用当前帧来源，相似度保留原命中归属。",
+        "透明帧、链接帧和读取失败帧均保留原始编号，失败后可继续浏览；修复缩略图连续方向键翻帧的焦点丢失。",
+        "升级保留 data 中的用户索引与素材绑定，原始 NPK/IMG 资源始终只读。"
       ],
       "minToolboxVersion": "0.4.1"
     }
