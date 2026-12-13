@@ -9,7 +9,7 @@
   "needAdmin": false,
   "projectUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Studio",
   "latest": {
-    "stable": "2.3.1"
+    "stable": "2.4.0"
   },
   "versions": [
     {
@@ -530,6 +530,20 @@
       "changelog": [
         "染色面板新增 0–100% 透明度调节，支持全部、所选部位和单个 IMG，调整可预览并随补丁导出。",
         "导入 IMG 后可从染色工作台直接导出 NPK 补丁。"
+      ],
+      "minToolboxVersion": "0.1.0"
+    },
+    {
+      "version": "2.4.0",
+      "channel": "stable",
+      "releaseDate": "2026-12-14",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Studio/releases/download/v2.4.0/dnf_avatar_studio-2.4.0-win-x64.zip",
+      "sha256": "A5FBF6A554C59DE8D4EE6BB053B64A51670473B1ADDF7C8D7FA8D7BC75FF93C2",
+      "size": 7004045,
+      "changelog": [
+        "新增「参考图搭配」，粘贴、拖入或导入 DNF 单人站姿截图，选择职业后即可在本机识别时装，支持与原图对比。",
+        "支持尝试还原染色，锁定已确认的部位后可重新识别其他部位，搭配可直接应用或存入时装橱窗。",
+        "启动时自动查找游戏目录，也可手动选择游戏根目录或 `ImagePacks2`。修复从快捷方式启动时配置和缓存位置可能变化的问题。"
       ],
       "minToolboxVersion": "0.1.0"
     }
