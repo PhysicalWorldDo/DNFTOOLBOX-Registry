@@ -9,7 +9,7 @@
   "needAdmin": false,
   "projectUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Workbench",
   "latest": {
-    "stable": "0.4.0"
+    "stable": "0.5.0"
   },
   "versions": [
     {
@@ -51,6 +51,21 @@
       "changelog": [
         "染色页新增可独立启用的线性减淡按钮，默认关闭并兼容旧项目。",
         "预览、逐帧拼合以及 IMG/NPK 导出统一应用线性减淡结果。"
+      ],
+      "minToolboxVersion": "0.1.0"
+    },
+    {
+      "version": "0.5.0",
+      "channel": "stable",
+      "releaseDate": "2026-12-28",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Workbench/releases/download/v0.5.0/dnf_avatar_workbench-0.5.0-win-x64.zip",
+      "sha256": "79581D4F44E7D9B590D1C5358A2FA5F2696D4E02F01C04EFA65AF69EC2F12F35",
+      "size": 2076391,
+      "changelog": [
+        "支持 BC7、BC7Prep、Oodle 压缩纹理及调色板帧，独立 IMG 和 NPK 均可导入。",
+        "兼容同一 IMG 中画布尺寸不同的帧，保留原始偏移。",
+        "新增浅色模式，可在顶栏切换并记住主题。",
+        "拼合预览可选棋盘格、黑白灰、晴空、暮山、自定义颜色或本地图片，底图不参与导出。"
       ],
       "minToolboxVersion": "0.1.0"
     }
