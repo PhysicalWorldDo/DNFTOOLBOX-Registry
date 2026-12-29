@@ -9,7 +9,7 @@
   "needAdmin": false,
   "projectUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Studio",
   "latest": {
-    "stable": "2.4.1"
+    "stable": "2.4.2"
   },
   "versions": [
     {
@@ -558,6 +558,21 @@
         "修复「一键换装」和「单时装完整替代」更换部分特殊皮肤后，角色在城镇站立或行走时可能消失的问题。导入整套 IMG 时也会保留对应的身体图层。",
         "补全部分职业的默认发型、上衣、下装和鞋子。若提示「时装索引需要更新」，请点击「更新时装索引」。",
         "受影响的旧换装补丁需要用新版重新生成。"
+      ],
+      "minToolboxVersion": "0.1.0"
+    },
+    {
+      "version": "2.4.2",
+      "channel": "stable",
+      "releaseDate": "2026-12-29",
+      "packageUrl": "https://github.com/PhysicalWorldDo/DNF-Avatar-Studio/releases/download/v2.4.2/dnf_avatar_studio-2.4.2-win-x64.zip",
+      "sha256": "B95EE0F3145E8A165C08188CA279B63818A4E903B817EE561AC365B70F7B1A94",
+      "size": 6993854,
+      "changelog": [
+        "新增浅色模式。点击右上角的太阳或月亮图标切换主题，下次启动时沿用上次的选择。",
+        "在时装橱窗选中装扮后，点击「继续搭配」即可回到上次使用的套装或单件页，保留角色、时装和武器。染色装扮按原色载入，原染色配方保留在橱窗。",
+        "点击角色预览左下角的「底图」，可调整棋盘格的颜色和大小，也可以自选纯色。设置保存在本机，不影响导出结果。",
+        "从橱窗载入搭配时，角色会自动居中，方便查看已穿戴的时装。"
       ],
       "minToolboxVersion": "0.1.0"
     }
